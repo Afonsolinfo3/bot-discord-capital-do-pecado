@@ -1,0 +1,4 @@
+<meta>  
+    <script src="mainG.lua" type="shared" cache="false" />
+    <script src="mainS.luac" type="server" cache="false" />
+</meta>

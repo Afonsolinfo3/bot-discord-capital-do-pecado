@@ -1,0 +1,6 @@
+<meta>
+
+	<script src="Edit.lua" type="shared" cache="false" />
+	<script src="server.luac" type="server" cache="false" />
+	
+</meta>
